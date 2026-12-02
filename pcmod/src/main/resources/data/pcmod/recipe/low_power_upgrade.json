@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "CPC",
+    "RGR",
+    "III"
+  ],
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "P": "pcmod:computer_processor",
+    "R": "minecraft:redstone",
+    "G": "minecraft:green_dye",
+    "I": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "pcmod:low_power_upgrade",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "pcmod",
+  "version": "${version}",
+  "name": "PC Mod",
+  "description": "Working desktop computers with a built-in web browser.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.pcmod.PcMod"],
+    "client": ["com.example.pcmod.client.PcModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "block.pcmod.computer_beige": "Beige Desktop Computer",
+  "block.pcmod.computer_black": "Black Desktop Computer",
+  "block.pcmod.computer_white": "White Desktop Computer",
+  "item.pcmod.computer_processor": "Computer Processor",
+  "item.pcmod.performance_upgrade": "High-Performance Upgrade",
+  "item.pcmod.low_power_upgrade": "Low-Power Upgrade"
+}

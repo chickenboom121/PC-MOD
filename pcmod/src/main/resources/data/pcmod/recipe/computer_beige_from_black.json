@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "pcmod:computer_black",
+    "minecraft:sand"
+  ],
+  "result": {
+    "id": "pcmod:computer_beige",
+    "count": 1
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "pcmod:item/performance_upgrade"
+  }
+}
